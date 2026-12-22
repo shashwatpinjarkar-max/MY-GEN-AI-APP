@@ -1,0 +1,6 @@
+{
+  "name": "HSC Commerce Buddy",
+  "description": "Multilingual Maharashtra State Board (MSBSHSE) Class 11 Commerce study companion in English, Hindi, and Marathi with Bilingual Mode, AI Concept Explainer, BK Journal Entry Coach, Quizzes, Flashcards, and Exam Answer Formatter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
